@@ -1,0 +1,202 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Parking Management System Architecture</title>
+
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+    margin:20px;
+}
+
+h1{
+    text-align:center;
+    color:#003366;
+}
+
+.container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.box{
+    background:white;
+    border:3px solid #003366;
+    border-radius:10px;
+    padding:15px;
+    margin:10px;
+    width:300px;
+    text-align:center;
+    font-weight:bold;
+    box-shadow:2px 2px 5px gray;
+}
+
+.row{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    width:100%;
+}
+
+.arrow{
+    font-size:35px;
+    color:blue;
+    margin:5px;
+}
+
+.smallbox{
+    background:white;
+    border:2px solid green;
+    border-radius:8px;
+    padding:10px;
+    width:220px;
+    text-align:center;
+    box-shadow:1px 1px 5px gray;
+}
+
+.footer{
+    margin-top:30px;
+    text-align:center;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>SMART PARKING MANAGEMENT SYSTEM ARCHITECTURE</h1>
+
+<div class="container">
+
+<div class="box">
+USER (Parking Attendant / Administrator)
+</div>
+
+<div class="arrow">↓</div>
+
+<div class="box">
+MENU DRIVEN CONSOLE INTERFACE
+</div>
+
+<div class="arrow">↓</div>
+
+<div class="row">
+
+<div class="smallbox">
+Parking Slot Configuration
+<br><br>
+• Slot ID
+<br>
+• Vehicle Type
+<br>
+• Zone
+<br>
+• Status
+</div>
+
+<div class="smallbox">
+Vehicle Entry Module
+<br><br>
+• Plate Number
+<br>
+• Vehicle Type
+<br>
+• Entry Time
+<br>
+• Slot Allocation
+</div>
+
+<div class="smallbox">
+Parking Duration & Fee Module
+<br><br>
+• Calculate Hours
+<br>
+• Current Tariff
+<br>
+• Total Fee
+</div>
+
+</div>
+
+<div class="arrow">↓</div>
+
+<div class="row">
+
+<div class="smallbox">
+Vehicle Exit Module
+<br><br>
+• Release Slot
+<br>
+• Payment
+<br>
+• Update Records
+</div>
+
+<div class="smallbox">
+Reports Module
+<br><br>
+• Available Slots
+<br>
+• Parked Vehicles
+<br>
+• Vehicle History
+<br>
+• Daily Revenue
+</div>
+
+<div class="smallbox">
+Tariff Update Module
+<br><br>
+• Car Price
+<br>
+• Motorcycle Price
+<br>
+• Truck Price
+</div>
+
+</div>
+
+<div class="arrow">↓</div>
+
+<div class="box">
+IN-MEMORY DATA STRUCTURES
+<br><br>
+Vector → Parking Slots
+<br>
+Map → Active Vehicles
+<br>
+Queue → Waiting Vehicles
+<br>
+Vector → Parking History
+</div>
+
+<div class="arrow">↓</div>
+
+<div class="box">
+OUTPUT
+<br><br>
+Parking Allocation
+<br>
+Fee Calculation
+<br>
+Reports
+<br>
+Revenue Summary
+</div>
+
+</div>
+
+<div class="footer">
+Designed using Object-Oriented Programming and Data Structures in C++
+</div>
+
+</body>
+</html>
+```
